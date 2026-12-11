@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-huggingface-trending-spaces": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/huggingface-trending-spaces"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
